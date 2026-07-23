@@ -1,0 +1,105 @@
+
+
+
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-fluid {
+    padding: 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background: #ffffff;
+}
+
+.card-header h3,
+.card-header h5 {
+    margin-bottom: 5px;
+}
+
+label {
+    color: #444;
+}
+
+.form-control {
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, .3);
+}
+
+
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-info {
+    color: white;
+}
+
+.btn-success {
+    color: white;
+}
+
+
+
+#comcontainer .card {
+    transition: 0.3s;
+    height: 100%;
+}
+
+
+
+#comcontainer .card-header {
+    background: #007bff;
+    color: white;
+}
+
+#comcontainer .card-header h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+#comcontainer .card-header h5 {
+    font-size: 14px;
+    word-break: break-word;
+}
+
+#comcontainer .card-body {
+    min-height: 120px;
+}
+
+#comcontainer .card-body p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.card-footer {
+    background: #fafafa;
+}
+
+
+
+.spinner {
+    position: fixed;
+    inset: 0;
+    background: rgba(255,255,255,.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
